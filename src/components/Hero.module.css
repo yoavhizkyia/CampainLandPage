@@ -1,0 +1,112 @@
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+}
+
+.headline {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  line-height: 1.2;
+}
+
+.summary {
+  font-size: 1.25rem;
+  color: #495057;
+  margin: 0 0 2rem 0;
+  line-height: 1.6;
+}
+
+.trustIndicators {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin: 2rem 0;
+  font-size: 0.95rem;
+  color: #6c757d;
+}
+
+.trustItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.trustIcon {
+  width: 20px;
+  height: 20px;
+  color: #28a745;
+}
+
+.ctaPrimary {
+  display: inline-block;
+  background: #ff6b35;
+  color: white;
+  padding: 1rem 3rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+}
+
+.ctaPrimary:hover,
+.ctaPrimary:focus {
+  background: #e85a2a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+}
+
+.ctaPrimary:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 70vh;
+    padding: 1.5rem 1rem;
+  }
+
+  .headline {
+    font-size: 2rem;
+  }
+
+  .summary {
+    font-size: 1.1rem;
+  }
+
+  .trustIndicators {
+    font-size: 0.85rem;
+    gap: 1rem;
+  }
+
+  .ctaPrimary {
+    padding: 0.875rem 2rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ctaPrimary {
+    transition: none;
+  }
+
+  .ctaPrimary:hover {
+    transform: none;
+  }
+}
